@@ -17,3 +17,10 @@ LIMITI IMPORTANTI:
 
 PUBBLICAZIONE:
 Caricare il contenuto della cartella nella root del repository GitHub Pages.
+
+
+AGGIORNAMENTO NEXUS STUDIO
+- Aggiunta sezione FELPE in tre colori: grigio, nero e bianco.
+- Concept hoodie: logo piccolo sul petto, retro senza stampa, label interna NS.
+- Aggiunta campagna editoriale con modelli.
+Nota: le foto dei modelli e le felpe sono immagini concept generate; non garantiscono la riproduzione esatta delle grafiche originali. Mantieni le foto originali T-shirt già incorporate nel sito. Prima della vendita, sostituisci le anteprime concept con fotografie dei capi effettivi.
