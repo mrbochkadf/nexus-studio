@@ -1,195 +1,31 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NEXUS STUDIO</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111"><meta name="description" content="NEXUS STUDIO — contemporary essentials. Streetwear essenziale, identità senza compromessi.">
+<title>NEXUS STUDIO — Contemporary Essentials</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <div class="bg-glow" id="bgGlow"></div>
-
-  <div class="top-bar">
-    <span class="shimmer-text">CONSEGNE VELOCI IN TUTTO IL MONDO — SPEDIZIONE GRATUITA DA 100€</span>
-  </div>
-
-  <header>
-    <div class="logo shine-effect">NEXUS<span>STUDIO</span></div>
-    <nav>
-      <a href="#collections">Collezioni</a>
-      <a href="#services">Info</a>
-      <button class="nav-highlight-btn" id="navShirtsBtn">T-Shirts</button>
-    </nav>
-    <div class="header-icons">
-      <button class="icon-btn" id="searchBtn">🔍</button>
-      <div class="icon-cart" id="cartWidget">🛒 <span id="cartCount">0</span></div>
-    </div>
-  </header>
-
-  <div class="search-bar-container" id="searchBarContainer">
-    <input type="text" placeholder="Cerca un prodotto o una collezione..." id="searchInput">
-    <button id="closeSearchBtn">X</button>
-  </div>
-
-  <section class="hero">
-    <div class="hero-content">
-      <span class="subtitle animated-fade">DROP 01 / OUT NOW</span>
-      <h1 class="glitch-title">Cambiamo il tuo stile,<br>definiamo il futuro</h1>
-      <p>Niente compromessi. Solo streetwear essenziale, linee pulite e un fit perfetto pensato per chi non vuole passare inosservato.</p>
-      
-      <div class="hero-buttons">
-        <button class="btn btn-light shine-button" id="heroBtn">Scopri la collezione</button>
-        <button class="btn btn-outline" id="openShirtsBtn">Vedi T-Shirts</button>
-      </div>
-    </div>
-  </section>
-
-  <section id="collections" class="section-padding hidden-reveal">
-    <div class="container">
-      <div class="categories-grid">
-        <div class="category-item">
-          <div class="circle-img img-1"></div>
-          <span>Novità</span>
-        </div>
-        <div class="category-item">
-          <div class="circle-img img-2"></div>
-          <span>Felpe</span>
-        </div>
-        <div class="category-item">
-          <div class="circle-img img-3"></div>
-          <span>Modelli Noir</span>
-        </div>
-        <div class="category-item">
-          <div class="circle-img img-4"></div>
-          <span>Accessori</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div id="shirts-overlay" class="overlay-panel">
-    <button class="close-overlay-btn" id="closeShirtsBtn">Chiudi X</button>
-    
-    <div class="overlay-content">
-      <span class="subtitle">Focus On</span>
-      <h2 class="glow-text">Collezione T-Shirts</h2>
-      
-      <div class="shirts-container">
-        <div class="shirt-card">
-          <div class="shirt-img-box img-nexus">
-            <span class="badge">Disponibile</span>
-          </div>
-          <h3>Nexus Black T-Shirt</h3>
-          <p class="shirt-desc">descrizione</p>
-          <div class="shirt-price">24.99 €</div>
-          <button class="add-to-cart-btn">Aggiungi al carrello</button>
-          <div class="buy-actions">
-            <span class="buy-title">Acquista ora via Supporto:</span>
-            <div class="buy-buttons">
-              <a href="https://wa.me/393770967628" target="_blank" class="buy-btn whatsapp">Scrivimi su WhatsApp</a>
-              <a href="mailto:nexusstudioita@gmail.com" class="buy-btn email">nexusstudioita@gmail.com</a>
-            </div>
-          </div>
-        </div>
-        
-        <div class="shirt-card">
-          <div class="shirt-img-box img-white-nexus">
-            <span class="badge">Disponibile</span>
-          </div>
-          <h3>Nexus White T-Shirt</h3>
-          <p class="shirt-desc">descrizione</p>
-          <div class="shirt-price">24.99 €</div>
-          <button class="add-to-cart-btn">Aggiungi al carrello</button>
-          <div class="buy-actions">
-            <span class="buy-title">Acquista ora via Supporto:</span>
-            <div class="buy-buttons">
-              <a href="https://wa.me/393770967628" target="_blank" class="buy-btn whatsapp">Scrivimi su WhatsApp</a>
-              <a href="mailto:nexusstudioita@gmail.com" class="buy-btn email">nexusstudioita@gmail.com</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="shirt-card">
-          <div class="shirt-box">⚡
-            <span class="badge stock-low">Ultimi pezzi</span>
-          </div>
-          <h3>prodotto</h3>
-          <p class="shirt-desc"></p>
-          <div class="shirt-price">0 €</div>
-          <button class="add-to-cart-btn">Aggiungi al carrello</button>
-          <div class="buy-actions">
-            <span class="buy-title">Acquista ora via Supporto:</span>
-            <div class="buy-buttons">
-              <a href="https://wa.me/393770967628" target="_blank" class="buy-btn whatsapp">Scrivimi su WhatsApp</a>
-              <a href="mailto:nexusstudioita@gmail.com" class="buy-btn email">nexusstudioita@gmail.com</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="support-section">
-        <h3 class="support-title">Serve aiuto con l'ordine?</h3>
-        <p class="support-text">Il nostro servizio clienti è attivo 24/7. Puoi effettuare l'ordine direttamente parlando con un nostro assistente.</p>
-        <div class="support-grid">
-          <a href="https://wa.me/393770967628" target="_blank" class="support-card-btn">
-            <span class="support-icon">💬</span>
-            <strong>Supporto Live WhatsApp</strong>
-            <span>+39 377 096 7628</span>
-          </a>
-          <a href="mailto:nexusstudioita@gmail.com" class="support-card-btn">
-            <span class="support-icon">✉️</span>
-            <strong>E-mail Ufficiale</strong>
-            <span>nexusstudioita@gmail.com</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <section id="services" class="section-padding hidden-reveal">
-    <div class="container">
-      <div class="features-row">
-        <div class="feature-block">
-          <div class="f-icon">✧</div>
-          <h3>Eccellenza Tessile</h3>
-          <p>Tessuti scelti con cura, cuciture resistenti, controllo meticoloso di ogni minimo dettaglio per una durata eterna.</p>
-        </div>
-        <div class="feature-block">
-          <div class="f-icon">✏️</div>
-          <h3>Studio Visivo</h3>
-          <p>Linee pulite, estetica geometrica, senza fronzoli. Solo la vera essenza del vestire contemporaneo.</p>
-        </div>
-        <div class="feature-block">
-          <div class="f-icon">🛡️</div>
-          <h3>Spedizioni Assicurate</h3>
-          <p>Resi facili entro 14 giorni, transazioni tracciate e supporto continuo per qualsiasi evenienza con l'ordine.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="container footer-grid">
-      <div>
-        <div class="logo">NEXUS<span>STUDIO</span></div>
-        <p>Il design incontra il minimalismo tessile.</p>
-      </div>
-      <div>
-        <h4>Info & Supporto</h4>
-        <p>WhatsApp: +39 377 096 7628</p>
-        <p>Email: nexusstudioita@gmail.com</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>©️ 2026 Nexus Studio - Tutti i diritti riservati</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="announcement">DROP 01 — CONTEMPORARY ESSENTIALS <span>•</span> NEXUS STUDIO</div>
+<header class="header"><a class="wordmark" href="#">NEXUS<span>STUDIO</span></a><nav><a href="#collection">COLLEZIONE</a><a href="#story">STORY</a><a href="#contact">CONTATTI</a></nav><a class="header-cta" href="#collection">SHOP DROP 01 ↗</a></header>
+<main>
+<section class="hero">
+<img class="hero-image" src="assets/campaign.jpg" alt="Le T-shirt originali NEXUS STUDIO nera e bianca">
+<div class="hero-shade"></div><div class="hero-copy"><p class="eyebrow">INDEPENDENT STREETWEAR — ITALY</p><h1>BUILT TO<br><em>STAND OUT.</em></h1><p class="hero-desc">Le grafiche originali NEXUS.<br>Un’identità, due versioni.</p><a class="button button-light" href="#collection">SCOPRI IL DROP <span>↘</span></a></div>
+<div class="hero-index">N° 001 / 2026</div><div class="hero-side">IDENTITY IN EVERY DETAIL</div>
+</section>
+<section class="intro" id="story"><p class="eyebrow">OUR POINT OF VIEW</p><h2>Non seguiamo il rumore.<br><span>Creiamo la nostra frequenza.</span></h2><p>NEXUS STUDIO nasce dall'incontro tra semplicità, carattere e cultura urbana. Capi essenziali, pensati per accompagnare ogni giorno.</p></section>
+<section class="collection" id="collection"><div class="section-head"><div><p class="eyebrow">DROP 01 / THE ESSENTIALS</p><h2>THE FIRST UNIFORM<span>.</span></h2></div><p>Le grafiche originali, esattamente come nel tuo sito.</p></div>
+<div class="products">
+<article class="product"><div class="product-photo dark"><img src="assets/nexus-tee.jpg" alt="NEXUS STUDIO black T-shirt"><span class="tag">DROP 01</span></div><div class="product-meta"><div><h3>NEXUS BLACK T-SHIRT</h3><p>Oversized fit · Black</p></div><strong>€24,99</strong></div><a class="product-link" href="https://wa.me/393770967628?text=Ciao%2C%20vorrei%20informazioni%20sulla%20NEXUS%20BLACK%20T-SHIRT">SCRIVICI SU WHATSAPP ↗</a></article>
+<article class="product"><div class="product-photo light"><img src="assets/white-nexus-tee.jpg" alt="NEXUS STUDIO white T-shirt"><span class="tag">DROP 01</span></div><div class="product-meta"><div><h3>NEXUS WHITE T-SHIRT</h3><p>Oversized fit · White</p></div><strong>€24,99</strong></div><a class="product-link" href="https://wa.me/393770967628?text=Ciao%2C%20vorrei%20informazioni%20sulla%20NEXUS%20WHITE%20T-SHIRT">SCRIVICI SU WHATSAPP ↗</a></article>
+</div><p class="availability">Disponibilità, taglie e spedizione da confermare al momento dell'ordine.</p></section>
+<section class="campaign-strip"><img src="assets/campaign.jpg" alt="NEXUS STUDIO editorial campaign"><div><p class="eyebrow">NOT JUST WHAT YOU WEAR</p><h2>MAKE IT<br><em>YOUR OWN.</em></h2><a class="button button-outline" href="#contact">ENTRA IN CONTATTO ↗</a></div></section>
+<section class="contact" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>PARLIAMONE.</h2><p>Per informazioni su prodotti, taglie e ordini, scrivici.</p><a class="button button-outline" href="https://wa.me/393770967628?text=Ciao%2C%20vorrei%20informazioni%20su%20NEXUS%20STUDIO">SCRIVICI SU WHATSAPP ↗</a><br><a class="contact-email" href="mailto:nexusstudioita2026@gmail.com">nexusstudioita2026@gmail.com ↗</a></section>
+</main>
+<footer><a class="wordmark" href="#">NEXUS<span>STUDIO</span></a><p>INDEPENDENT STREETWEAR — ITALY</p><span>© 2026 NEXUS STUDIO</span></footer>
+<script src="script.js"></script>
+</body></html>
